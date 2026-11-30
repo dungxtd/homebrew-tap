@@ -3,11 +3,11 @@
 # their keys) after each release, and the installers stay on ckpro's
 # releases (macOS DMGs and Linux AppImages); keep this structure.
 cask "ckpro" do
-  version "0.3.5"
-  sha256 arm:          "b14127adf927b7385b1c6cfacfc59eb2b922ad9eb0769a875243c94e0fd41bb3",
-         intel:        "1389892a0b4e0d2bfa5fa99821ad464d30732b99db343242b2b8a2c4d60113c3",
-         arm64_linux:  "221bb371782a89c1e57aaf0abd3d61e6d34b467ee2c2c2b94af52e99329db6c5",
-         x86_64_linux: "dc011b1f9bf5c58fbe505618da8184c06114bc0116140fe1012f2db2783a8e1e"
+  version "0.3.6"
+  sha256 arm:          "3e95970dafd4eac439cbc18a2e2e8bbd82190dda8facbd938d4921953c73d23b",
+         intel:        "c70d6ce0c64f524b735246ce4260a46da99f6409780958c3a8c461c664e23fa3",
+         arm64_linux:  "72b0fa1774c4175f3a0e54a19b5c0a2a2c2b484ba44f9d91f735c92e14b08bce",
+         x86_64_linux: "c9b43cda524f95ea7cfa8ff7f0d2b34d49e572e7bde4b616ac90cf5708bb5b32"
 
   on_macos do
     on_arm do
